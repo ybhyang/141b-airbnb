@@ -1,0 +1,6 @@
+*.csv
+*.csv.gz
+*.db
+*.sqlite
+__pycache__/
+.ipynb_checkpoints/
